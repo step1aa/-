@@ -1,0 +1,3 @@
+def get_orders():
+    if not os.path.exists(ORDERS_FILE):
+        return []
