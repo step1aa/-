@@ -38,6 +38,24 @@
 
 Пароль для входа в админку при первом запуске: `1234`.
 
+## Скриншоты работы программы
+
+* **Главное меню программы**
+  <img width="337" height="256" alt="image" src="https://github.com/user-attachments/assets/a685e271-1603-48f0-8486-924d0553c12b" />
+
+
+* **Оформление заказа для ребёнка (открывается детское меню)**
+  <img width="470" height="561" alt="image" src="https://github.com/user-attachments/assets/8d46a830-711c-470d-8d11-19ec45e0e3a2" />
+
+
+* **Оформление заказа для взрослого гостя (основное меню)**
+  <img width="391" height="303" alt="image" src="https://github.com/user-attachments/assets/2674a216-874c-4973-9a1e-bccd6f655864" />
+
+
+* **Оплата заказа и автоматическая печать чека**
+  <img width="301" height="417" alt="image" src="https://github.com/user-attachments/assets/9928c79e-7a62-40e8-b6ac-b1afac7bcbdb" />
+
+
 ## Что можно доработать в будущем
 
 * Сделать отдельный файл для меню, чтобы добавленные админом блюда сохранялись после перезапуска программы.
