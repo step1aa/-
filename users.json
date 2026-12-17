@@ -1,0 +1,3 @@
+def get_users():
+    if not os.path.exists(USERS_FILE):
+        return {}
